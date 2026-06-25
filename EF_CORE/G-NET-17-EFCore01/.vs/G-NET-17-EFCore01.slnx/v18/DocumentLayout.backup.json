@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\ASP.net\\C#\\Sessions\\EF_CORE\\G-NET-17-EFCore01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9318EA09-9B46-4BA7-AF98-6A6AD72A6F56}|G-NET-17-EFCore01\\G-NET-17-EFCore01.csproj|f:\\asp.net\\c#\\sessions\\ef_core\\g-net-17-efcore01\\g-net-17-efcore01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9318EA09-9B46-4BA7-AF98-6A6AD72A6F56}|G-NET-17-EFCore01\\G-NET-17-EFCore01.csproj|solutionrelative:g-net-17-efcore01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\ASP.net\\C#\\Sessions\\EF_CORE\\G-NET-17-EFCore01\\G-NET-17-EFCore01\\Program.cs",
+              "RelativeDocumentMoniker": "G-NET-17-EFCore01\\Program.cs",
+              "ToolTip": "F:\\ASP.net\\C#\\Sessions\\EF_CORE\\G-NET-17-EFCore01\\G-NET-17-EFCore01\\Program.cs",
+              "RelativeToolTip": "G-NET-17-EFCore01\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T06:44:24.124Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

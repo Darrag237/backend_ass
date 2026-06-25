@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\ASP.net\\C#\\Sessions\\adv\\assig01_advanced\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{12319336-C7DF-4847-BF86-C64353F95BCF}|assig01_advanced\\assig01_advanced.csproj|f:\\asp.net\\c#\\sessions\\adv\\assig01_advanced\\assig01_advanced\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12319336-C7DF-4847-BF86-C64353F95BCF}|assig01_advanced\\assig01_advanced.csproj|solutionrelative:assig01_advanced\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\ASP.net\\C#\\Sessions\\adv\\assig01_advanced\\assig01_advanced\\Program.cs",
+              "RelativeDocumentMoniker": "assig01_advanced\\Program.cs",
+              "ToolTip": "F:\\ASP.net\\C#\\Sessions\\adv\\assig01_advanced\\assig01_advanced\\Program.cs",
+              "RelativeToolTip": "assig01_advanced\\Program.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAuwCkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T05:46:56.666Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
